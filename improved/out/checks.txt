@@ -1,0 +1,5 @@
+Checks of row 500 (AI, Automation, and Expertise), run on 2026-12-18 and again on 2026-12-22.
+Main output (United States, Figure 2(a), -0.024 [-0.064, 0.016]): not checkable, the postings are vendor data.
+Exposure from public data against Tables 1 and 2: checks_exposure.txt (written by code/02_check_exposure.py).
+Pooling code on the printed country estimates: checks_meta.txt (written by code/05_meta_check.py).
+Execution test on made-up files: test/RESULT.txt (passed or failed only).

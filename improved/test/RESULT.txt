@@ -1,0 +1,29 @@
+Execution test on made-up files (row 500). Only passed or failed is recorded.
+balance rule drops exactly the planted gaps: passed
+panel balanced, 51 months per kept occupation: passed
+Equation (7) finishes for 3 countries and 2 outcomes: passed
+planted effect inside the 95 percent interval in every country: passed
+pooled estimate: planted effect inside its 95 percent interval: passed
+Equation (9) option finishes with three terms: passed
+panel used for the estimator test is unbalanced: passed
+dummy matrix has full column rank: passed
+within estimator equals dummy-variable OLS: coefficients: passed
+within estimator equals dummy-variable OLS: clustered standard errors (no correction): passed
+REML pooling of identical estimates returns that estimate with tau2 zero: passed
+stub expertise scorer runs on all O*NET 27.2 tasks and writes MADE UP files in test/: passed
+stub scores parsed through the printed JSON key, all in 0 to 100: passed
+04_panel_did.py command line finishes on made-up files: passed
+switch --unrated equal reaches the expertise change and covers the occupations of the exposure file: passed
+switch --weights equal reaches the expertise change and covers the occupations of the exposure file: passed
+switch --level 6 reaches the expertise change and covers the occupations of the exposure file: passed
+switch --labels human reaches the expertise change and covers the occupations of the exposure file: passed
+title and task go into the prompt: passed
+the script stops while the prompt file is the placeholder: passed
+both spellings of the reply key are read: passed
+exposure and expertise given as two files give the same estimates as one file: passed
+the losses of each sample step are written, the planted gaps among them: passed
+a cell given twice stops the panel script: passed
+switch --post-start changes the estimate: passed
+switch --std changes the estimate when countries hold different occupations: passed
+switch --correction changes the errors only: none below cluster below nonnested: passed
+effects counted by nonnested = rank of the dummy matrix less the occupation effects: passed

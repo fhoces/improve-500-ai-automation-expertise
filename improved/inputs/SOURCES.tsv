@@ -1,0 +1,4 @@
+file	address	date	sha256	note
+full_labelset.tsv	https://github.com/openai/GPTs-are-GPTs (data/full_labelset.tsv, public data of Eloundou et al. 2024)	2026-12-18	094378905e1f3349e50a9a83dc69643a2ef227954d611c8316a46da08cb3d8de	the file at https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/full_labelset.tsv has the same sha256 on 2026-12-22
+Task Statements.txt	https://www.onetcenter.org/dl_files/database/db_27_2_text.zip (O*NET 27.2, CC BY 4.0; zip sha256 e5f89d41a7dcb4adf93622037a83ac93a8a1e73f2b34115e5b3de423681b843c)	2026-12-18	2f64d2f0cd978d23afc7ab265debd76d334b6b75feec83d78434e30d4fac9678	kept from the build; no script reads it (the task text comes from full_labelset.tsv)
+Task Ratings.txt	https://www.onetcenter.org/dl_files/database/db_27_2_text.zip (O*NET 27.2, CC BY 4.0)	2026-12-18	c9aeadb26fce0134b6e1c0d44654b1c7e6819b8514fd489f9817836804a11bb4	the zip was downloaded again on 2026-12-22; zip and file have the same sha256

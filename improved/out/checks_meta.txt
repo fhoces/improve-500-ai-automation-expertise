@@ -1,0 +1,10 @@
+Check of the pooling code on printed inputs (Figure 2 panel (a), PDF page 29). Row 500.
+country lines read: 39 (paper: 39); pooled line read: (-0.062, -0.094, -0.029)
+pooled estimate | printed -0.062 | ours -0.0615 | within 0.0015
+lower end | printed -0.094 | ours -0.0936 | within 0.0015
+upper end | printed -0.029 | ours -0.0293 | within 0.0015
+tau2 0.008313; I2 0.899 (not printed with this figure)
+negative country estimates | text 28 | ours 28 | same
+intervals below zero | text 15 | ours 15 | same
+intervals above zero | text 2 | ours 2 | same
+Inputs rounded to 3 decimals: gaps up to about 0.001 are rounding. Printed inputs: no level added.

@@ -1,0 +1,91 @@
+Diagnostic: Equation (5) exposure from public data against printed values (row 500).
+Verdict words: 'same at 2 decimals' or 'differs'. Diagnostic only; no switch chosen by these.
+
+== default (IM weights, unrated occupations dropped) (occ_exposure.csv)
+Table 2 | Industrial Truck and Tractor Operators (53-7051.00) | printed 0.05 | ours 0.0453 | same at 2 decimals
+Table 2 | Hairdressers, Hairstylists, and Cosmetologists (39-5012.00) | printed 0.07 | ours 0.0706 | same at 2 decimals
+Table 2 | Locker Room, Coatroom, and Dressing Room Attendants (39-3093.00) | printed 0.04 | ours 0.0446 | same at 2 decimals
+Table 2 | Marketing Managers (11-2021.00) | printed 0.50 | ours 0.5003 | same at 2 decimals
+Table 2 | Human Resources Specialists (13-1071.00) | printed 0.64 | ours 0.6381 | same at 2 decimals
+Table 2 | Public Relations Specialists (27-3031.00) | printed 0.59 | ours 0.5854 | same at 2 decimals
+Table 2 | Fast Food and Counter Workers (35-3023.00) | printed 0.08 | ours 0.0840 | same at 2 decimals
+Table 2 | Welders, Cutters, Solderers, and Brazers (51-4121.00) | printed 0.07 | ours 0.0688 | same at 2 decimals
+Table 2 | Surgical Assistants (29-9093.00) | printed 0.04 | ours 0.0391 | same at 2 decimals
+Table 2 | First-Line Supervisors of Retail Sales Workers (41-1011.00) | printed 0.50 | ours 0.5005 | same at 2 decimals
+Table 2 | Executive Secretaries and Executive Administrative Assistants (43-6011.00) | printed 0.63 | ours 0.6344 | same at 2 decimals
+Table 2 | Computer User Support Specialists (15-1232.00) | printed 0.60 | ours 0.5987 | same at 2 decimals
+Table 2: 12 of 12 same at 2 decimals
+Table 1 Panel B | N | printed 889 | ours 873 | differs
+Table 1 Panel B | mean | printed 0.34 | ours 0.3386 | same
+Table 1 Panel B | SD | printed 0.22 | ours 0.2196 | same
+Table 1 Panel B | P10 | printed 0.05 | ours 0.0450 | same
+Table 1 Panel B | P50 | printed 0.36 | ours 0.3531 | differs
+Table 1 Panel B | P90 | printed 0.60 | ours 0.5966 | same
+Table 1 Panel B | N with an expertise change | printed 781 | ours 797 | differs
+
+== unrated occupations on equal weights (occ_exposure_unrated_equal.csv)
+Table 2 | Industrial Truck and Tractor Operators (53-7051.00) | printed 0.05 | ours 0.0453 | same at 2 decimals
+Table 2 | Hairdressers, Hairstylists, and Cosmetologists (39-5012.00) | printed 0.07 | ours 0.0706 | same at 2 decimals
+Table 2 | Locker Room, Coatroom, and Dressing Room Attendants (39-3093.00) | printed 0.04 | ours 0.0446 | same at 2 decimals
+Table 2 | Marketing Managers (11-2021.00) | printed 0.50 | ours 0.5003 | same at 2 decimals
+Table 2 | Human Resources Specialists (13-1071.00) | printed 0.64 | ours 0.6381 | same at 2 decimals
+Table 2 | Public Relations Specialists (27-3031.00) | printed 0.59 | ours 0.5854 | same at 2 decimals
+Table 2 | Fast Food and Counter Workers (35-3023.00) | printed 0.08 | ours 0.0840 | same at 2 decimals
+Table 2 | Welders, Cutters, Solderers, and Brazers (51-4121.00) | printed 0.07 | ours 0.0688 | same at 2 decimals
+Table 2 | Surgical Assistants (29-9093.00) | printed 0.04 | ours 0.0391 | same at 2 decimals
+Table 2 | First-Line Supervisors of Retail Sales Workers (41-1011.00) | printed 0.50 | ours 0.5005 | same at 2 decimals
+Table 2 | Executive Secretaries and Executive Administrative Assistants (43-6011.00) | printed 0.63 | ours 0.6344 | same at 2 decimals
+Table 2 | Computer User Support Specialists (15-1232.00) | printed 0.60 | ours 0.5987 | same at 2 decimals
+Table 2: 12 of 12 same at 2 decimals
+Table 1 Panel B | N | printed 889 | ours 923 | differs
+Table 1 Panel B | mean | printed 0.34 | ours 0.3440 | same
+Table 1 Panel B | SD | printed 0.22 | ours 0.2199 | same
+Table 1 Panel B | P10 | printed 0.05 | ours 0.0473 | same
+Table 1 Panel B | P50 | printed 0.36 | ours 0.3590 | same
+Table 1 Panel B | P90 | printed 0.60 | ours 0.6042 | same
+Table 1 Panel B | N with an expertise change | printed 781 | ours 836 | differs
+
+== equal weights (occ_exposure_equal_weights.csv)
+Table 2 | Industrial Truck and Tractor Operators (53-7051.00) | printed 0.05 | ours 0.0455 | same at 2 decimals
+Table 2 | Hairdressers, Hairstylists, and Cosmetologists (39-5012.00) | printed 0.07 | ours 0.0652 | same at 2 decimals
+Table 2 | Locker Room, Coatroom, and Dressing Room Attendants (39-3093.00) | printed 0.04 | ours 0.0435 | same at 2 decimals
+Table 2 | Marketing Managers (11-2021.00) | printed 0.50 | ours 0.5000 | same at 2 decimals
+Table 2 | Human Resources Specialists (13-1071.00) | printed 0.64 | ours 0.6346 | differs
+Table 2 | Public Relations Specialists (27-3031.00) | printed 0.59 | ours 0.5833 | differs
+Table 2 | Fast Food and Counter Workers (35-3023.00) | printed 0.08 | ours 0.0893 | differs
+Table 2 | Welders, Cutters, Solderers, and Brazers (51-4121.00) | printed 0.07 | ours 0.0833 | differs
+Table 2 | Surgical Assistants (29-9093.00) | printed 0.04 | ours 0.0357 | same at 2 decimals
+Table 2 | First-Line Supervisors of Retail Sales Workers (41-1011.00) | printed 0.50 | ours 0.5000 | same at 2 decimals
+Table 2 | Executive Secretaries and Executive Administrative Assistants (43-6011.00) | printed 0.63 | ours 0.6364 | differs
+Table 2 | Computer User Support Specialists (15-1232.00) | printed 0.60 | ours 0.5938 | differs
+Table 2: 6 of 12 same at 2 decimals
+Table 1 Panel B | N | printed 889 | ours 923 | differs
+Table 1 Panel B | mean | printed 0.34 | ours 0.3432 | same
+Table 1 Panel B | SD | printed 0.22 | ours 0.2193 | same
+Table 1 Panel B | P10 | printed 0.05 | ours 0.0476 | same
+Table 1 Panel B | P50 | printed 0.36 | ours 0.3571 | same
+Table 1 Panel B | P90 | printed 0.60 | ours 0.6000 | same
+Table 1 Panel B | N with an expertise change | printed 781 | ours 837 | differs
+
+== human labels instead of GPT-4 labels (occ_exposure_human_labels.csv)
+Table 2 | Industrial Truck and Tractor Operators (53-7051.00) | printed 0.05 | ours 0.0477 | same at 2 decimals
+Table 2 | Hairdressers, Hairstylists, and Cosmetologists (39-5012.00) | printed 0.07 | ours 0.0471 | differs
+Table 2 | Locker Room, Coatroom, and Dressing Room Attendants (39-3093.00) | printed 0.04 | ours 0.1279 | differs
+Table 2 | Marketing Managers (11-2021.00) | printed 0.50 | ours 0.5953 | differs
+Table 2 | Human Resources Specialists (13-1071.00) | printed 0.64 | ours 0.5826 | differs
+Table 2 | Public Relations Specialists (27-3031.00) | printed 0.59 | ours 0.7966 | differs
+Table 2 | Fast Food and Counter Workers (35-3023.00) | printed 0.08 | ours 0.0876 | differs
+Table 2 | Welders, Cutters, Solderers, and Brazers (51-4121.00) | printed 0.07 | ours 0.0345 | differs
+Table 2 | Surgical Assistants (29-9093.00) | printed 0.04 | ours 0.0357 | same at 2 decimals
+Table 2 | First-Line Supervisors of Retail Sales Workers (41-1011.00) | printed 0.50 | ours 0.4302 | differs
+Table 2 | Executive Secretaries and Executive Administrative Assistants (43-6011.00) | printed 0.63 | ours 0.7361 | differs
+Table 2 | Computer User Support Specialists (15-1232.00) | printed 0.60 | ours 0.6613 | differs
+Table 2: 2 of 12 same at 2 decimals
+Table 1 Panel B | N | printed 889 | ours 873 | differs
+Table 1 Panel B | mean | printed 0.34 | ours 0.2982 | differs
+Table 1 Panel B | SD | printed 0.22 | ours 0.2073 | differs
+Table 1 Panel B | P10 | printed 0.05 | ours 0.0311 | differs
+Table 1 Panel B | P50 | printed 0.36 | ours 0.3004 | differs
+Table 1 Panel B | P90 | printed 0.60 | ours 0.5797 | differs
+Table 1 Panel B | N with an expertise change | printed 781 | ours 858 | differs
+

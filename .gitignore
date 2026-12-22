@@ -1,0 +1,8 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/full_labelset.tsv
+improved/inputs/Task Ratings.txt
+improved/inputs/Task Statements.txt
+improved/test/*_stub.csv
+improved/test/tmp/
