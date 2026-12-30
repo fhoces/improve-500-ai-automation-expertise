@@ -5,8 +5,8 @@
 | Study | AI, Automation, and Expertise |
 | Authors | Bouke Klein Teeselink and Daniel Carey, 2026 |
 | Version used | Working paper dated April 17, 2026. Listed at https://sites.google.com/view/boukekleinteeselink/working-papers |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the authors' data; marks "our code", "occupation exposure built by us from public labels" and "expertise scores not computed (paid calls)" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run on the authors' data; marks "our code", "occupation exposure built by us from public labels" and "expertise scores not computed (paid calls)" |
 | Date | 18 December 2026 (searches, plan, code, checks); 22 December 2026 (second check, corrections, this report) |
 | Done by | Claude Opus 5.5 (searches, plan, code and checks) and Claude Opus 5.6 (second check, corrections, report), under the census project's improvement protocol |
 | Cost | 10.28 dollars at API list prices: 8.20 for the plan, code and checks of 18 December and 2.08 for the second check of 22 December |
@@ -15,7 +15,7 @@
 The paper compares job postings in occupations more and less exposed to AI, before and after the release of ChatGPT, in
 39 countries. In the United States, one standard deviation more exposure goes with a change of -0.024 in log postings
 (95 percent interval -0.064 to 0.016, Figure 2, panel a). The authors published no code and no data. This work adds
-Python code from the raw inputs to that estimate, which moves the study from 3 to 4 of 7: code now exists, though
+Python code from the raw inputs to that estimate, which moves the study from 2 to 3 of 6: code now exists, though
 it cannot be run to the end without the vendor's job postings and paid calls to a language model.
 
 ## 2. What the authors published
